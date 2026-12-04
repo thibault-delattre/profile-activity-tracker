@@ -2,36 +2,36 @@
   "schemaVersion": 6,
   "username": "thibault-delattre",
   "sourceCount": 1,
-  "generatedAt": "2026-12-03T21:43:11.394Z",
+  "generatedAt": "2026-12-04T00:56:57.703Z",
   "periods": {
     "week": {
-      "from": "2026-11-27",
-      "to": "2026-12-03",
+      "from": "2026-11-28",
+      "to": "2026-12-04",
       "days": 7
     },
     "month": {
-      "from": "2026-11-04",
-      "to": "2026-12-03",
+      "from": "2026-11-05",
+      "to": "2026-12-04",
       "days": 30
     },
     "year": {
-      "from": "2025-12-04",
-      "to": "2026-12-03",
+      "from": "2025-12-05",
+      "to": "2026-12-04",
       "days": 365
     }
   },
   "activity": {
     "week": {
-      "contributions": 66,
-      "activeDays": 6
+      "contributions": 61,
+      "activeDays": 5
     },
     "month": {
-      "contributions": 286,
-      "activeDays": 28
+      "contributions": 281,
+      "activeDays": 27
     },
     "year": {
-      "contributions": 2942,
-      "activeDays": 206
+      "contributions": 2927,
+      "activeDays": 205
     },
     "total": {
       "contributions": 5888,
@@ -67,6 +67,6 @@
   "rateLimit": {
     "cost": 1,
     "remaining": 4998,
-    "resetAt": "2026-12-03T22:43:11Z"
+    "resetAt": "2026-12-04T01:56:58Z"
   }
 }
